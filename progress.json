@@ -1,0 +1,7 @@
+{
+  "levels": [
+    { "id": 1, "title": "Level 1: Rust’a Giriş" },
+    { "id": 2, "title": "Level 2: Değişkenler ve Tipler" },
+    { "id": 3, "title": "Level 3: Fonksiyonlar ve Kontrol Akışı" }
+  ]
+}
